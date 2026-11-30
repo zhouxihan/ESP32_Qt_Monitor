@@ -1,0 +1,12 @@
+# 忽略 Qt 编译产生的文件
+build/
+*.pro.user
+*.o
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# 忽略 ESP32 编译产生的大文件
+*.bin
+*.elf
+*.map
